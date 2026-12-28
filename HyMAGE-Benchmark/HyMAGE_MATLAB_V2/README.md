@@ -16,7 +16,6 @@ The toolkit supports consistent statistical analysis and publication-quality vis
 - Group degree distribution
 - Hypercoreness distribution
 - Power-law persistence
-- Temporal locality
 - Community structures
 
 Example input
@@ -62,7 +61,6 @@ analyze_intersecting_pairs(hypergraph);
 analyze_group_degrees(hypergraph);
 analyze_hypercoreness(hypergraph);
 analyze_power_law_persistence(hypergraph);
-analyze_temporal_locality(hypergraph);
 analyze_community_structures(hypergraph);
 ```
 
