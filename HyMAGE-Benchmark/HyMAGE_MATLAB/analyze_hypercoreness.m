@@ -1,6 +1,6 @@
 function analyze_hypercoreness(hypergraph)
 
-    fprintf('分析超核度分布...\n');
+
     fprintf('Analyzing hypercoreness distribution (P9)...\n');
     
     edges = hypergraph.edges;
@@ -125,5 +125,5 @@ function analyze_hypercoreness(hypergraph)
     fclose(fid);
     
     fprintf('✅ Results saved to: %s\n', result_file);
-    fprintf('超核度分布分析完成！\n');
+
 end
