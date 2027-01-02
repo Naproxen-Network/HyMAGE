@@ -6,6 +6,14 @@ This repository is the official implementation of **HyMAGE: Semantic-Aware Dynam
 
 ![Main Mechanism](Fig/Main.png)
 
+## Supplementary Experiments
+
+![Figures SI1 and SI2](Fig/Figure-SI-1-2.png)
+
+![Figures SI3 and SI4](Fig/Figure-SI-3-4.png)
+
+![Figure SI5. Model comparison and ablation study results](Fig/Figure-SI-5.png)
+
 ## Key Features
 
 - **Semantic Preferential Attachment**: Nodes form and dissolve hyperedges via LLM-based semantic reasoning.
