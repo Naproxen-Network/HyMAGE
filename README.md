@@ -6,7 +6,7 @@ This repository is the official implementation of **HyMAGE: Semantic-Aware Dynam
 
 ![Main Mechanism](Fig/Main.png)
 
-## Supplementary Experiments
+## Experiments
 
 ![Figures SI1 and SI2](Fig/Figure-SI-1-2.png)
 
